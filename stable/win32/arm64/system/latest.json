@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/abacusai/deepagent-releases/releases/download/1.106.24908/AbacusAISetup-arm64-1.106.24908.exe",
-  "name": "1.106.24908",
-  "version": "7ade9196f025150048530a5778a2f4a7a7e70ee2",
-  "productVersion": "1.106.24908",
-  "hash": "46b4eea6874e894243b19283f0a909e203c9cf85",
-  "timestamp": "1765448064037",
-  "sha256hash": "160347e2554dd62d79301a383af845f276519c70473e13999f8f4f6138e16734"
+  "url": "https://github.com/abacusai/deepagent-releases/releases/download/2.5.6/AbacusAISetup-arm64-2.5.6.exe",
+  "name": "2.5.6",
+  "version": "0afb45a36f2b97c8455247659f1155967b8bb883",
+  "productVersion": "2.5.6",
+  "hash": "84c0d3b7e8a71f6b4fb564d90e2f18469215fde6",
+  "timestamp": "1796990320728",
+  "sha256hash": "4fd73d9824ef10bdde938b8c3581a5d185c8bac7e01986b50b050120e8aaf7e9"
 }
