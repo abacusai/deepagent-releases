@@ -1,0 +1,8 @@
+version: 2.5.6
+files:
+  - url: https://static.abacus.ai/abacusai/releases/2.5.6/AbacusAIDesktopSetup-x64-2.5.6.exe
+    sha512: WvOi/hvDSAj8QovCOt9JBlMWyxUuzHhgtHi8t3CV+E9395433LjHz5nQzAd6fYA07VJY+e4cRrdATd3MJIKFFQ==
+    size: 272691872
+path: https://static.abacus.ai/abacusai/releases/2.5.6/AbacusAIDesktopSetup-x64-2.5.6.exe
+sha512: WvOi/hvDSAj8QovCOt9JBlMWyxUuzHhgtHi8t3CV+E9395433LjHz5nQzAd6fYA07VJY+e4cRrdATd3MJIKFFQ==
+releaseDate: '2026-12-11T11:37:10.000Z'
