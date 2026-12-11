@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/abacusai/deepagent-releases/releases/download/1.106.24908/AbacusAI-darwin-arm64-1.106.24908.zip",
-  "name": "1.106.24908",
-  "version": "7ade9196f025150048530a5778a2f4a7a7e70ee2",
-  "productVersion": "1.106.24908",
-  "hash": "8e043d85730b32a389bc43b0a3f159f31877f65c",
-  "timestamp": "1765448417940",
-  "sha256hash": "0bad599c46452d384cb572512869d1cfe079573376e0498ef0925f7bdeb20016"
+  "url": "https://github.com/abacusai/deepagent-releases/releases/download/2.5.6/AbacusAIDesktop-darwin-arm64-2.5.6.zip",
+  "name": "2.5.6",
+  "version": "0afb45a36f2b97c8455247659f1155967b8bb883",
+  "productVersion": "2.5.6",
+  "hash": "70cb29d950bcb73b76e33a208c7edcc1f2c10d70",
+  "timestamp": "1796990083567",
+  "sha256hash": "ea3b6b602866942a7f5f136b381c873f673938321ad86283b4313385eb48dbf3"
 }
