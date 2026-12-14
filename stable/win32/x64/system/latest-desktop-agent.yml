@@ -1,0 +1,8 @@
+version: 2.5.7
+files:
+  - url: https://static.abacus.ai/abacusai/releases/2.5.7/AbacusAIDesktopSetup-x64-2.5.7.exe
+    sha512: FKi+UJkDYfhcVECEyCLhhmpyQG4avzdHXbEfc2JdBCzAxAlCXfoaAm0gCMvTno5kCG3SqaOKSyP2WPL4pfco7g==
+    size: 272739600
+path: https://static.abacus.ai/abacusai/releases/2.5.7/AbacusAIDesktopSetup-x64-2.5.7.exe
+sha512: FKi+UJkDYfhcVECEyCLhhmpyQG4avzdHXbEfc2JdBCzAxAlCXfoaAm0gCMvTno5kCG3SqaOKSyP2WPL4pfco7g==
+releaseDate: '2026-12-14T09:38:32.000Z'
