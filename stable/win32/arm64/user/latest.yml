@@ -1,8 +1,8 @@
-version: 1.106.24908
+version: 2.4.10
 files:
-  - url: https://static.abacus.ai/abacusai/releases/1.106.24908/AbacusAIListenerSetup-arm64-1.106.24908.exe
-    sha512: R60qSr53IT1AspSsBfPzWDhxcRGPo4biwNRYZlJEJfohKgCX/wryRftAYsWPC/r5CR3vp0I5gwYO4yqHjW1ncg==
-    size: 210113232
-path: https://static.abacus.ai/abacusai/releases/1.106.24908/AbacusAIListenerSetup-arm64-1.106.24908.exe
-sha512: R60qSr53IT1AspSsBfPzWDhxcRGPo4biwNRYZlJEJfohKgCX/wryRftAYsWPC/r5CR3vp0I5gwYO4yqHjW1ncg==
-releaseDate: '2025-12-11T10:06:25.589Z'
+  - url: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIListenerSetup-arm64-2.5.8.exe
+    sha512: ndCuiIO2KsZjXCziGWev6WWRTFtTqYPX7kWN00Am0+1x2M4jymaX497jZKEE9t2Tc3DR7UA9/T6q0ualsdacPA==
+    size: 120479608
+path: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIListenerSetup-arm64-2.5.8.exe
+sha512: ndCuiIO2KsZjXCziGWev6WWRTFtTqYPX7kWN00Am0+1x2M4jymaX497jZKEE9t2Tc3DR7UA9/T6q0ualsdacPA==
+releaseDate: '2026-12-18T16:13:43.000Z'
