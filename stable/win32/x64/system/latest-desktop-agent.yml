@@ -1,0 +1,8 @@
+version: 2.5.8
+files:
+  - url: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIDesktopSetup-x64-2.5.8.exe
+    sha512: 9RqGy5KwfxdXG4cSX06G7VendPkcO58PXgv+zFgpWDtwNZ2zP/GwCRm7Nvx7xi2sLv8O7CYt8YBtLZl+uLatUg==
+    size: 273681592
+path: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIDesktopSetup-x64-2.5.8.exe
+sha512: 9RqGy5KwfxdXG4cSX06G7VendPkcO58PXgv+zFgpWDtwNZ2zP/GwCRm7Nvx7xi2sLv8O7CYt8YBtLZl+uLatUg==
+releaseDate: '2026-12-18T16:17:54.000Z'
