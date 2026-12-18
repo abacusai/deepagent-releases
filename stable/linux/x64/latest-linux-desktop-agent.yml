@@ -1,0 +1,15 @@
+version: 2.5.9
+files:
+  - url: https://static.abacus.ai/abacusai/releases/2.5.9/AbacusAIDesktop-linux-x64.AppImage
+    sha512: KOzQhj1fr0mogooGDgJ4EbYhWxRbXD7aaUK5yLw9aKE7dE5xaQDd94XqJDGHbkLq4QsRNeFeaN476L25tpnvhQ==
+    size: 254197154
+    blockMapSize: 265654
+  - url: https://static.abacus.ai/abacusai/releases/2.5.9/abacusai-app_2.5.9_amd64.deb
+    sha512: cf+YVVxJHgHq66nEBXcpq0bBzRH9qWyH61sC6PlFchDE5GxSxGZDIdSpMDeaDO8D8MrnFBeOD8miE1trq8iTKA==
+    size: 204388828
+  - url: https://static.abacus.ai/abacusai/releases/2.5.9/abacusai-app-2.5.9-el8.x86_64.rpm
+    sha512: C8+vY3BCSYeEjSRiV/imMngi9ceR6M52FpS0WCqibCY2W4wZ02Ybw+PeHPNOOZjcYCFSK2l5PCezc8MR+l806A==
+    size: 179515149
+path: https://static.abacus.ai/abacusai/releases/2.5.9/AbacusAIDesktop-linux-x64.AppImage
+sha512: KOzQhj1fr0mogooGDgJ4EbYhWxRbXD7aaUK5yLw9aKE7dE5xaQDd94XqJDGHbkLq4QsRNeFeaN476L25tpnvhQ==
+releaseDate: '2026-12-18T16:51:28.722Z'
