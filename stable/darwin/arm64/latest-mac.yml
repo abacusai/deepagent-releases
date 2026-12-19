@@ -1,11 +1,11 @@
-version: 1.106.24908
+version: 2.4.10
 files:
-  - url: https://static.abacus.ai/abacusai/releases/1.106.24908/AbacusAIListener-darwin-arm64-1.106.24908.zip
-    sha512: VBJjJBn3kE9zCbC07QU2yyRcZYF8vtnBpinIJ+My1PzM5K2aazXBOaZNYx2hRrnRf0tfLDAR2RgbClMTy/mZRQ==
-    size: 232731064
-  - url: https://static.abacus.ai/abacusai/releases/1.106.24908/AbacusAIListener.arm64.1.106.24908.dmg
-    sha512: ZHs+mvogvRGy6hZ8GlGJdgo82dvyvfyyaekTz9DHPdMXjTYMiyKDlsB4NKUMs2mLNTD3je3JL/i1oCGQSY3mCA==
-    size: 232414699
-path: https://static.abacus.ai/abacusai/releases/1.106.24908/AbacusAIListener-darwin-arm64-1.106.24908.zip
-sha512: VBJjJBn3kE9zCbC07QU2yyRcZYF8vtnBpinIJ+My1PzM5K2aazXBOaZNYx2hRrnRf0tfLDAR2RgbClMTy/mZRQ==
-releaseDate: '2025-12-11T10:06:08.794Z'
+  - url: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIListener-darwin-arm64-2.5.8.zip
+    sha512: wyhVwCTnkwxi03gO8tjH/JHPvwQbFEfgPtM4iD6LlDJCfGf/K/uAGe3OPyrFDnXeMZfpzkUdb2hp7PZbWK+nbA==
+    size: 136025965
+  - url: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIListener.arm64.2.5.8.dmg
+    sha512: CX6G/WMkcxYPX8B42kF8dGTs5ViREq8FbSH/TsGTQn5v1UkZScP4j4qNH0GaJYXpcrG79Oni1/tQ1ITakEUwug==
+    size: 135659371
+path: https://static.abacus.ai/abacusai/releases/2.5.8/AbacusAIListener-darwin-arm64-2.5.8.zip
+sha512: wyhVwCTnkwxi03gO8tjH/JHPvwQbFEfgPtM4iD6LlDJCfGf/K/uAGe3OPyrFDnXeMZfpzkUdb2hp7PZbWK+nbA==
+releaseDate: '2026-12-18T16:10:44.281Z'
