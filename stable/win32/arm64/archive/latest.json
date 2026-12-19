@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/abacusai/deepagent-releases/releases/download/1.106.24908/AbacusAI-win32-arm64-1.106.24908.zip",
-  "name": "1.106.24908",
-  "version": "7ade9196f025150048530a5778a2f4a7a7e70ee2",
-  "productVersion": "1.106.24908",
-  "hash": "70670df394824788fd1eba6bcf88f25fb4b8c0c4",
-  "timestamp": "1765448068507",
-  "sha256hash": "4763e3429c43287b8e770e0ae576e398cb855ea23c2470b56e5b2f22656d37e1"
+  "url": "https://github.com/abacusai/deepagent-releases/releases/download/2.5.6/AbacusAIDesktopSetup-arm64-2.5.6.exe",
+  "name": "2.5.6",
+  "version": "0afb45a36f2b97c8455247659f1155967b8bb883",
+  "productVersion": "2.5.6",
+  "hash": "6ca814badb7dab877e919142f09672d3ccd707c1",
+  "timestamp": "1796990336447",
+  "sha256hash": "ce391fa18ce641393a3e24a939d650c64d6f7dcc8f71181cef6732ee16f011fc"
 }
