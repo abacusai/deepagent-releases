@@ -1,0 +1,11 @@
+version: 2.5.10
+files:
+  - url: https://static.abacus.ai/abacusai/releases/2.5.10/AbacusAIDesktop-darwin-x64-2.5.10.zip
+    sha512: KnQ8H03dClVew385O+P37INQ1Y5Zbwg6mF6MhvHuKfUw7Vb7K+k1iQC3YkvdNzDpoNnXQaQrm9fhrUVyeKwb5g==
+    size: 240580226
+  - url: https://static.abacus.ai/abacusai/releases/2.5.10/AbacusAIDesktop.x64.2.5.10.dmg
+    sha512: qL0MjYCNqJcuN6DqY6DLh2NGP+9dJx0IcJ52mPLgIwkFugKjvDSfUFlnnD56OxMVdRf9FclyTxCDYtMaRFXtjA==
+    size: 238932753
+path: https://static.abacus.ai/abacusai/releases/2.5.10/AbacusAIDesktop-darwin-x64-2.5.10.zip
+sha512: KnQ8H03dClVew385O+P37INQ1Y5Zbwg6mF6MhvHuKfUw7Vb7K+k1iQC3YkvdNzDpoNnXQaQrm9fhrUVyeKwb5g==
+releaseDate: '2026-12-23T15:01:50.244Z'
