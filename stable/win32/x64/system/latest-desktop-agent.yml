@@ -1,0 +1,8 @@
+version: 2.5.10
+files:
+  - url: https://static.abacus.ai/abacusai/releases/2.5.10/AbacusAIDesktopSetup-x64-2.5.10.exe
+    sha512: 2XDiF8PqyRhZkaF9HP9qyAJhd8+Gjk3v8/XB7b6BDIglgOPm36E6htsVYPcYlkrurnn8whUrALsAMkpnltUgLQ==
+    size: 273908496
+path: https://static.abacus.ai/abacusai/releases/2.5.10/AbacusAIDesktopSetup-x64-2.5.10.exe
+sha512: 2XDiF8PqyRhZkaF9HP9qyAJhd8+Gjk3v8/XB7b6BDIglgOPm36E6htsVYPcYlkrurnn8whUrALsAMkpnltUgLQ==
+releaseDate: '2026-12-23T15:02:17.000Z'
